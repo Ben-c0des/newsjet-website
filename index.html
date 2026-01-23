@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="NewsJet - Your favorite news sites, ad-free. A privacy-focused iOS news aggregator with Reader Mode and AI summaries.">
+    <title>NewsJet - Ad-Free News Superapp</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <span class="logo-icon">📰</span>
+                <span class="logo-text">NewsJet</span>
+            </a>
+            <div class="nav-links">
+                <a href="#home" class="nav-link" data-section="home">Home</a>
+                <a href="#support" class="nav-link" data-section="support">Support</a>
+                <a href="#privacy" class="nav-link" data-section="privacy">Privacy</a>
+            </div>
+            <button class="mobile-menu-btn" aria-label="Toggle menu">
+                <span class="hamburger"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu">
+        <a href="#home" class="mobile-nav-link" data-section="home">Home</a>
+        <a href="#support" class="mobile-nav-link" data-section="support">Support</a>
+        <a href="#privacy" class="mobile-nav-link" data-section="privacy">Privacy</a>
+    </div>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Home Section -->
+        <section id="home" class="section home-section">
+            <div class="container">
+                <div class="hero">
+                    <div class="hero-badge">iOS App</div>
+                    <h1 class="hero-title">NewsJet</h1>
+                    <p class="hero-subtitle">Your favorite news sites, finally ad-free</p>
+                    <a href="https://apps.apple.com/us" class="cta-button" target="_blank" rel="noopener">
+                        <svg class="apple-icon" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/>
+                        </svg>
+                        Download on the App Store
+                    </a>
+                </div>
+
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <span class="feature-icon">📱</span>
+                        <h3>Never Lose Your Place</h3>
+                        <p>Articles open in a popup - read them and jump right back to where you were. No more hunting for where you left off.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <span class="feature-icon">🔄</span>
+                        <h3>One-Tap Site Switching</h3>
+                        <p>Flip through Google News, BBC, NYT, and 30+ more sources with a single tap. Like channel surfing, but for news.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <span class="feature-icon">🛡️</span>
+                        <h3>Built-In Ad Blocker</h3>
+                        <p>Pop-ups, auto-play videos, cookie banners - all blocked automatically. Every page loads cleaner and faster.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <span class="feature-icon">📖</span>
+                        <h3>Reader Mode</h3>
+                        <p>Pure, distraction-free reading. Just the article text - no sidebars, no clutter, no visual noise.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <span class="feature-icon">✨</span>
+                        <h3>AI Summaries</h3>
+                        <p>Get key points in seconds with Apple Intelligence. Powered entirely on-device - your reading stays private.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <span class="feature-icon">🔒</span>
+                        <h3>Privacy First</h3>
+                        <p>No account required. No tracking. No data collection. Your reading habits are yours alone.</p>
+                    </div>
+                </div>
+
+                <div class="included-section">
+                    <h2>What's Included</h2>
+                    <ul class="included-list">
+                        <li>30+ pre-configured news sites</li>
+                        <li>One-tap site switching</li>
+                        <li>Article popup system</li>
+                        <li>Built-in ad blocker</li>
+                        <li>Distraction-free Reader Mode</li>
+                        <li>AI-powered article summaries</li>
+                        <li>Add unlimited custom sites</li>
+                        <li>Drag-to-reorder site list</li>
+                        <li>Per-site filter controls</li>
+                    </ul>
+                </div>
+
+                <div class="pricing-section">
+                    <div class="price-tag">$0.99</div>
+                    <p class="pricing-note">One purchase. No subscriptions. No ads. Ever.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Support Section -->
+        <section id="support" class="section support-section hidden">
+            <div class="container">
+                <h1 class="section-title">Support</h1>
+
+                <div class="support-card contact-card">
+                    <h2>📧 Contact Us</h2>
+                    <p>Have questions, issues, or feedback? We're here to help.</p>
+                    <a href="mailto:dare-tank5r@icloud.com" class="email-link">dare-tank5r@icloud.com</a>
+                </div>
+
+                <div class="support-card">
+                    <h2>🚀 Getting Started</h2>
+                    <ol class="support-list">
+                        <li><strong>Download NewsJet</strong> from the App Store and open it.</li>
+                        <li><strong>Browse the news feed</strong> - Google News loads by default.</li>
+                        <li><strong>Tap "Next Site"</strong> (bottom-right button) to switch between news sources.</li>
+                        <li><strong>Tap any article</strong> - it opens in a popup so you never lose your place.</li>
+                        <li><strong>Customize your sources</strong> - tap the three-dot menu > Settings to add, remove, or reorder sites.</li>
+                    </ol>
+                </div>
+
+                <div class="support-card">
+                    <h2>🛠️ Troubleshooting</h2>
+
+                    <div class="faq-item">
+                        <h4>Articles not loading correctly?</h4>
+                        <p>In the article popup, tap "Issue?" > "Reset Article View". This disables Reader Mode and Ad Blocker for that article.</p>
+                    </div>
+
+                    <div class="faq-item">
+                        <h4>AI Summary not working?</h4>
+                        <p>AI Summaries require an iPhone 15 Pro or later (or M1+ iPad/Mac) with Apple Intelligence enabled. Go to Settings > Apple Intelligence & Siri to enable it.</p>
+                    </div>
+
+                    <div class="faq-item">
+                        <h4>Can I add my own news sites?</h4>
+                        <p>Yes! Tap the three-dot menu > Settings > tap the three dots in the top-left > Add News Site. Enter any news website URL.</p>
+                    </div>
+
+                    <div class="faq-item">
+                        <h4>How do I reorder my sites?</h4>
+                        <p>Go to Settings and drag sites using the grip handle on the right side of each row.</p>
+                    </div>
+
+                    <div class="faq-item">
+                        <h4>Why can't I save passwords in NewsJet?</h4>
+                        <p>For security reasons, iOS doesn't allow in-app browsers to save new passwords. Log into your accounts in Safari first, then NewsJet will auto-fill those saved credentials.</p>
+                    </div>
+                </div>
+
+                <div class="support-card">
+                    <h2>💡 Feedback & Feature Requests</h2>
+                    <p>We love hearing from our users! Whether it's a bug report, feature idea, or just to say hello - we read every email.</p>
+                    <a href="mailto:dare-tank5r@icloud.com" class="email-link">dare-tank5r@icloud.com</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Privacy Section -->
+        <section id="privacy" class="section privacy-section hidden">
+            <div class="container">
+                <h1 class="section-title">Privacy Policy</h1>
+                <p class="last-updated">Last Updated: January 23, 2026</p>
+
+                <div class="privacy-card">
+                    <h2>Introduction</h2>
+                    <p>NewsJet ("we", "our", or "the app") is committed to protecting your privacy. This Privacy Policy explains how we handle your information when you use our iOS application.</p>
+                    <p><strong>Developer:</strong> Benjamin Staab</p>
+                </div>
+
+                <div class="privacy-card">
+                    <h2>Information We Collect</h2>
+                    <p><strong>We do not collect any personal information.</strong></p>
+                    <p>NewsJet is designed with privacy as a core principle. The app:</p>
+                    <ul>
+                        <li>Does not require account creation or login</li>
+                        <li>Does not collect, store, or transmit personal data</li>
+                        <li>Does not use analytics or tracking services</li>
+                        <li>Does not share any data with third parties</li>
+                        <li>Does not access your contacts, photos, or other device data</li>
+                    </ul>
+                </div>
+
+                <div class="privacy-card">
+                    <h2>Local Data Storage</h2>
+                    <p>NewsJet stores the following data locally on your device only:</p>
+                    <ul>
+                        <li><strong>Site preferences:</strong> Your configured news sources and their order</li>
+                        <li><strong>App settings:</strong> Reader Mode, Ad Blocker, and AI Summary preferences</li>
+                        <li><strong>Website data:</strong> Standard browser cookies and cache for news websites you visit</li>
+                    </ul>
+                    <p>This data never leaves your device and can be deleted by uninstalling the app.</p>
+                </div>
+
+                <div class="privacy-card">
+                    <h2>Third-Party Websites</h2>
+                    <p>NewsJet displays content from third-party news websites. When you visit these sites through the app, those websites may collect data according to their own privacy policies. We encourage you to review the privacy policies of the news sites you visit.</p>
+                    <p>Our built-in ad blocker helps protect your privacy by blocking many trackers and advertisements on these websites.</p>
+                </div>
+
+                <div class="privacy-card">
+                    <h2>AI Article Summaries</h2>
+                    <p>The AI Summary feature uses Apple's on-device Foundation Models (Apple Intelligence). This means:</p>
+                    <ul>
+                        <li>All AI processing happens entirely on your device</li>
+                        <li>Article content is never sent to external servers for summarization</li>
+                        <li>Apple does not have access to your article content or summaries</li>
+                        <li>We have no access to your article content or summaries</li>
+                    </ul>
+                </div>
+
+                <div class="privacy-card">
+                    <h2>Children's Privacy</h2>
+                    <p>NewsJet is not directed at children under 13. We do not knowingly collect personal information from children. Since we do not collect any personal information from any users, this policy applies universally.</p>
+                </div>
+
+                <div class="privacy-card">
+                    <h2>Data Security</h2>
+                    <p>Since we do not collect or transmit personal data, there is no risk of your personal information being compromised through our servers. All your preferences and browsing data remain on your device.</p>
+                </div>
+
+                <div class="privacy-card">
+                    <h2>Changes to This Policy</h2>
+                    <p>We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated "Last Updated" date. Continued use of the app after changes constitutes acceptance of the updated policy.</p>
+                </div>
+
+                <div class="privacy-card">
+                    <h2>Your Rights</h2>
+                    <p>Since we do not collect personal information, there is no personal data for us to provide, correct, or delete. You can delete all locally stored app data by uninstalling NewsJet from your device.</p>
+                </div>
+
+                <div class="privacy-card">
+                    <h2>Contact Us</h2>
+                    <p>If you have any questions about this Privacy Policy or our privacy practices, please contact us at:</p>
+                    <a href="mailto:dare-tank5r@icloud.com" class="email-link">dare-tank5r@icloud.com</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 NewsJet by Benjamin Staab. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#privacy">Privacy Policy</a>
+                <a href="#support">Support</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
